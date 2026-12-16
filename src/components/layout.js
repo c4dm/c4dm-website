@@ -16,6 +16,14 @@ const navItems = [
 
 const socialMediaItems = [
   {
+    iconName: "fa-linkedin",
+    link: "https://www.linkedin.com/company/c4dm/",
+  },
+  {
+    iconName: "fa-bluesky",
+    link: "https://bsky.app/profile/c4dm.bsky.social",
+  },
+  {
     iconName: "fa-twitter",
     link: "https://twitter.com/c4dm",
   },
