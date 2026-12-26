@@ -230,6 +230,25 @@ section.hero::before {
     }
 }
 
+// Tall photo shown beside the text of a news post
+.news-photo-right {
+    float: right;
+    clear: right;
+    width: 500px;
+    margin: 0 0 1rem 2rem;
+
+    // Start the next section below the photo
+    ~ h2 {
+        clear: right;
+    }
+
+    @media (max-width: $tablet) {
+          float: none;
+          width: 100%;
+          margin: 0 0 1rem 0;
+    }
+}
+
 // Hidden element to automate matching users in Elements
 .elements-id {
     display: none;
